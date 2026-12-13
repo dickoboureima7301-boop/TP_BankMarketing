@@ -1,0 +1,11 @@
+# Application Streamlit et modèles (fiche de TP)
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+plotly>=5.18
+
+# Notebook (facultatif pour l'application)
+ipykernel
+nbformat
+kaleido>=1.0   # export des graphiques Plotly en images (nécessite Google Chrome)
